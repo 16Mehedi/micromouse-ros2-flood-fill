@@ -1,6 +1,14 @@
 # Micromouse Maze Solver (ROS 2 + Gazebo)
 
-A small two-wheeled robot that explores an unknown 16×16 maze and finds its way to the centre using the **flood fill** algorithm. It runs in simulation with ROS 2 Humble and Gazebo Classic 11.
+## Task
+
+Solve the **micromouse competition maze** using the **flood fill** method.
+
+In a micromouse competition, a small robot must find its own way from a corner of a 16×16 maze to the centre, without knowing where the walls are. This project solves that task in simulation: the robot detects walls with a laser sensor, updates its map in every cell, and uses flood fill to choose the next move until it reaches the centre.
+
+**Built with:** ROS 2 Humble, Gazebo Classic 11, Python
+
+**Maze:** competition format, with 16×16 cells of 18 cm, a start in the corner and a goal of 4 cells in the centre
 
 **Result:** the robot reaches the goal in **100 moves**, in about 2 minutes 15 seconds of simulation time.
 
