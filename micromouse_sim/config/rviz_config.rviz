@@ -1,0 +1,76 @@
+{
+    "Panels": [
+        {
+            "Class": "rviz_common/Displays",
+            "Name": "Displays"
+        },
+        {
+            "Class": "rviz_common/Views",
+            "Name": "Views"
+        }
+    ],
+    "Visualization Manager": {
+        "Class": "",
+        "Displays": [
+            {
+                "Class": "rviz_default_plugins/Grid",
+                "Name": "Grid",
+                "Enabled": false,
+                "Value": false
+            },
+            {
+                "Class": "rviz_default_plugins/MarkerArray",
+                "Name": "Maze",
+                "Enabled": true,
+                "Value": true,
+                "Topic": {
+                    "Value": "/maze_markers",
+                    "Depth": 5,
+                    "History Policy": "Keep Last",
+                    "Reliability Policy": "Reliable",
+                    "Durability Policy": "Volatile"
+                }
+            },
+            {
+                "Class": "rviz_default_plugins/RobotModel",
+                "Name": "Robot",
+                "Enabled": true,
+                "Value": true,
+                "Description Source": "Topic",
+                "Description Topic": {
+                    "Value": "/robot_description",
+                    "Depth": 5,
+                    "History Policy": "Keep Last",
+                    "Reliability Policy": "Reliable",
+                    "Durability Policy": "Transient Local"
+                }
+            }
+        ],
+        "Enabled": true,
+        "Global Options": {
+            "Fixed Frame": "map",
+            "Background Color": "48; 48; 48",
+            "Frame Rate": 30
+        },
+        "Name": "root",
+        "Tools": [
+            {
+                "Class": "rviz_default_plugins/MoveCamera"
+            }
+        ],
+        "Value": true,
+        "Views": {
+            "Current": {
+                "Class": "rviz_default_plugins/TopDownOrtho",
+                "Name": "Current View",
+                "Angle": 0,
+                "Scale": 180,
+                "Target Frame": "<Fixed Frame>",
+                "Value": "TopDownOrtho (rviz_default_plugins)",
+                "X": 1.44,
+                "Y": 1.44
+            },
+            "Saved": null
+        }
+    }
+}
